@@ -3,7 +3,7 @@ import { ServicePanelItem } from "../types";
 export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
   {
     id: "fire-door-inspections",
-    title: "Fire Door Inspections",
+    title: "Fire Door Inspection",
     badge: "Certified Inspection",
     tagline:
       "Complete assessment on the function and condition of your fire doors",
@@ -17,6 +17,25 @@ export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
       "Complete check on door leaf, frame, seals, hinges & hardware",
       "Detailed photographic survey & defect report",
       "Annual compliance certificate issued for your legal records",
+    ],
+    ctaText: "Get an Inspection Estimate",
+  },
+  {
+    id: "fire-stopping",
+    title: "Fire Stopping",
+    badge: "Passive Fire Protection",
+    tagline: "Sealing openings to prevent smoke, heat and fire from spreading",
+    metaTitle:
+      "Fire Stopping & Penetration Sealing London & Kent | Cosmic Fire",
+    metaDescription:
+      "Certified fire stopping and penetration sealing across London & Kent. Subdividing buildings with fire-resistant compartments to stop fire spread.",
+    description:
+      "Fire stopping is the sealing of any openings in order to prevent smoke, heat, and fire from spreading through buildings. We create fire-resistant sections within buildings using a variety of tested fire-resistant materials that when combined restrict fire spread effectively. We provide a complete assessment of your building with clear recommendations and timescales.",
+    highlights: [
+      "Seals service breaches around pipes, cables, conduits & ducts",
+      "Creates fire-resisting compartments across floors and walls",
+      "Tailored combination of certified fire-stopping products",
+      "Complete building assessment and project recommendations",
     ],
     ctaText: "Get an Inspection Estimate",
   },
@@ -40,6 +59,25 @@ export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
     ctaText: "Get an Installation Estimate",
   },
   {
+    id: "door-upgrade",
+    title: "Fire Door Upgrade",
+    badge: "Compliant Retrofitting",
+    tagline:
+      "Upgrading existing timber fire doors to meet current UK fire safety standards",
+    metaTitle: "Fire Door Upgrades & Retrofitting London & Kent | Cosmic Fire",
+    metaDescription:
+      "Certified fire door upgrades in London & Kent. Retrofitting intumescent strips, smoke seals, drop seals, and fire-rated hardware.",
+    description:
+      "Upgrading existing fire doors is often a practical and cost-effective alternative to full replacement when the door leaf and frame remain structurally sound. Our specialists retrofit certified intumescent strips, cold smoke seals, fire-rated hinges, overhead closers, and glazing systems to restore full statutory compliance.",
+    highlights: [
+      "Cost-effective compliance upgrade without full doorset replacement",
+      "Retrofitting intumescent strips, cold smoke seals & threshold seals",
+      "Upgrading hinges, latches, locks & overhead door closers",
+      "Full photographic compliance record and certification on completion",
+    ],
+    ctaText: "Get a Door Upgrade Estimate",
+  },
+  {
     id: "fire-door-maintenance",
     title: "Fire Door Maintenance",
     badge: "Certified Maintenance",
@@ -59,83 +97,46 @@ export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
     ctaText: "Get a Maintenance Estimate",
   },
   {
-    id: "fire-stopping",
-    title: "Fire Stopping",
-    badge: "Passive Fire Protection",
-    tagline: "Sealing openings to prevent smoke, heat and fire from spreading",
-    metaTitle:
-      "Fire Stopping & Penetration Sealing London & Kent | Cosmic Fire",
-    metaDescription:
-      "Certified fire stopping and penetration sealing across London & Kent. Subdividing buildings with fire-resistant compartments to stop fire spread.",
-    description:
-      "Fire stopping is the sealing of any openings in order to prevent smoke, heat, and fire from spreading through buildings. We create fire-resistant sections within buildings using a variety of tested fire-resistant materials that when combined restrict fire spread effectively. We provide a complete assessment of your building with clear recommendations and timescales.",
-    highlights: [
-      "Seals service breaches around pipes, cables, conduits & ducts",
-      "Creates fire-resisting compartments across floors and walls",
-      "Tailored combination of certified fire-stopping products",
-      "Complete building assessment and project recommendations",
-    ],
-    ctaText: "Get an Inspection Estimate",
-  },
-  {
-    id: "fire-door-manufacturing",
-    title: "Fire Door Manufacturing",
-    badge: "Bespoke Joinery",
+    id: "dry-lining",
+    title: "Dry Lining",
+    badge: "Fire-Rated Partitions",
     tagline:
-      "Bespoke fire door manufacturing tailored to your exact decor and specification",
-    metaTitle: "Bespoke Fire Door Manufacturing London & Kent | Cosmic Fire",
+      "Fire-rated dry lining and partition wall systems for commercial buildings",
+    metaTitle: "Fire-Rated Dry Lining & Partitions London & Kent | Cosmic Fire",
     metaDescription:
-      "Bespoke commercial fire doors rated from 30 mins to 4 hours in London & Kent. Acoustic ratings up to 54dB, hardwood, softwood, and flush styles.",
+      "Commercial fire-rated dry lining, plasterboard partitions, and shaft wall systems across London & Kent. Built to UK Building Regulations.",
     description:
-      "We manufacture fire doors to match any style of decor whilst maintaining complete certification to all fire regulations. We work both independently and in partnership with Interior Designers, Architects, builders, and contractors. Every doorset incorporates your specific design requirements while being fully regulated and certificated on all parts, including frames and glass.",
+      "We install certified fire-rated dry lining, metal stud partitions, and shaft wall systems engineered to provide reliable compartmentation in commercial, residential, and industrial premises. Every partition is constructed to tested manufacturer specifications to achieve 30 to 120+ minutes of fire resistance.",
     highlights: [
-      "Fire ratings from 30 minutes up to 4 hours (FD30 – FD240)",
-      "Acoustic fire doors rated up to 54dB sound reduction",
-      "Hardwood, softwood, moulded, and flush contemporary finishes",
-      "Fully regulated on all components including frames and glazed panels",
+      "Fire-rated plasterboard & metal stud partition systems (30–120 mins)",
+      "Acoustic and thermal insulation integration within partition cavities",
+      "Shaft wall & riser enclosure linings for multi-storey buildings",
+      "Installed strictly to tested manufacturer and Building Regs standards",
     ],
-    ctaText: "Get an Inspection Estimate",
+    ctaText: "Get a Dry Lining Estimate",
   },
   {
-    id: "steel-doors",
-    title: "Steel Doors",
-    badge: "Up to 4-Hour Fire Resistance",
+    id: "fire-barriers",
+    title: "Fire Barrier",
+    badge: "Concealed Void Protection",
     tagline:
-      "High performance steel fire doors for maximum safety across London & Kent",
-    metaTitle: "Commercial Steel Fire Doors London & Kent | Cosmic Fire",
+      "Essential fire barriers preventing flame and smoke spread in hidden voids",
+    metaTitle: "Fire Barriers & Void Protection London & Kent | Cosmic Fire",
     metaDescription:
-      "High performance steel fire doors certified up to 4 hours in London & Kent. Robust, secure, and low maintenance solutions tested to UK fire standards.",
+      "Ventilated and solid fire barriers across London & Kent. Preventing flame and smoke spread within ceiling voids and partition walls.",
     description:
-      "Our steel fire doors are certified for up to 4 hours, providing a robust and low-maintenance solution designed to stop fire spread long enough for sprinkler systems to work and protect emergency fire crews entering the building. All our inspectors are fully qualified, and only ironmongery tested and approved with its doorset is used.",
+      "Fire barrier systems are essential to prevent the spread of smoke and fire through obscured spaces within a building, such as suspended ceiling voids, raised floors, and hidden wall voids. We supply and install certified ventilated and solid fire barriers tailored to a wide range of void dimensions and structural layouts.",
     highlights: [
-      "Certified fire resistance ratings for up to 4 hours (FD240)",
-      "Robust, low-maintenance, and tamper-resistant steel doorsets",
-      "Fully qualified fire safety inspectors & comprehensive surveys",
-      "Exclusively approved and tested ironmongery fitted with each doorset",
+      "Halts hidden fire propagation within ceiling voids and wall structures",
+      "Ventilated fire barriers with expanding intumescent strips",
+      "High-density rock mineral wool & certified wire-reinforced systems",
+      "Fully compliant with Building Regulations Approved Document B",
     ],
-    ctaText: "Get a Steel Door Estimate",
-  },
-  {
-    id: "fire-curtains",
-    title: "Fire Curtains",
-    badge: "Deployable Barriers",
-    tagline: "Automatic gravity fail-safe curtains containing smoke and fire",
-    metaTitle: "Commercial Fire Curtains London & Kent | Cosmic Fire",
-    metaDescription:
-      "Automatic deployable fire curtains across London & Kent. Creates temporary barriers across open spaces to prevent flame and smoke spread.",
-    description:
-      "In the event of a fire, a fire curtain creates an automatic temporary barrier across an opening to contain smoke and flames. When activated by an alarm, the curtain descends seamlessly under gravity fail-safe operation, preventing fire and toxic smoke from spreading from one room to another across open-plan atriums, corridors, and doorways.",
-    highlights: [
-      "Automatic gravity fail-safe descent upon fire alarm activation",
-      "Maintains open-plan architectural spaces without fixed walls",
-      "Up to 120+ minutes integrity and smoke containment rating",
-      "Side guide channels, bottom bars & emergency retract switches",
-    ],
-    ctaText: "Get a Fire Curtain Estimate",
+    ctaText: "Get a Barrier Estimate",
   },
   {
     id: "intumescent-coatings",
-    title: "Intumescent Coatings",
+    title: "Intumescent Coating",
     badge: "Structural Fire Protection",
     tagline:
       "Fire-retardant paint providing up to 120 minutes structural steel resistance",
@@ -151,26 +152,6 @@ export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
       "Full dry film thickness (DFT) compliance verification & certificate",
     ],
     ctaText: "Get a Coating Estimate",
-  },
-  {
-    id: "fire-barriers",
-    title: "Fire Barriers",
-    badge: "Concealed Void Protection",
-    tagline:
-      "Essential fire barriers preventing flame and smoke spread in hidden voids",
-    metaTitle:
-      "Fire Barriers & Void Protection London & Kent | Cosmic Fire",
-    metaDescription:
-      "Ventilated and solid fire barriers across London & Kent. Preventing flame and smoke spread within ceiling voids and partition walls.",
-    description:
-      "Fire barrier systems are essential to prevent the spread of smoke and fire through obscured spaces within a building, such as suspended ceiling voids, raised floors, and hidden wall voids. We supply and install certified ventilated and solid fire barriers tailored to a wide range of void dimensions and structural layouts.",
-    highlights: [
-      "Halts hidden fire propagation within ceiling voids and wall structures",
-      "Ventilated fire barriers with expanding intumescent strips",
-      "High-density rock mineral wool & certified wire-reinforced systems",
-      "Fully compliant with Building Regulations Approved Document B",
-    ],
-    ctaText: "Get a Barrier Estimate",
   },
   {
     id: "air-sealing",
@@ -191,6 +172,62 @@ export const DETAILED_SERVICES_DATA: ServicePanelItem[] = [
       "Air permeability testing, mastic sealing & membrane installation",
     ],
     ctaText: "Get an Air Sealing Estimate",
+  },
+  {
+    id: "fire-curtains",
+    title: "Fire Curtain",
+    badge: "Deployable Barriers",
+    tagline: "Automatic gravity fail-safe curtains containing smoke and fire",
+    metaTitle: "Commercial Fire Curtains London & Kent | Cosmic Fire",
+    metaDescription:
+      "Automatic deployable fire curtains across London & Kent. Creates temporary barriers across open spaces to prevent flame and smoke spread.",
+    description:
+      "In the event of a fire, a fire curtain creates an automatic temporary barrier across an opening to contain smoke and flames. When activated by an alarm, the curtain descends seamlessly under gravity fail-safe operation, preventing fire and toxic smoke from spreading from one room to another across open-plan atriums, corridors, and doorways.",
+    highlights: [
+      "Automatic gravity fail-safe descent upon fire alarm activation",
+      "Maintains open-plan architectural spaces without fixed walls",
+      "Up to 120+ minutes integrity and smoke containment rating",
+      "Side guide channels, bottom bars & emergency retract switches",
+    ],
+    ctaText: "Get a Fire Curtain Estimate",
+  },
+  {
+    id: "steel-doors",
+    title: "Steel Door",
+    badge: "Up to 4-Hour Fire Resistance",
+    tagline:
+      "High performance steel fire doors for maximum safety across London & Kent",
+    metaTitle: "Commercial Steel Fire Doors London & Kent | Cosmic Fire",
+    metaDescription:
+      "High performance steel fire doors certified up to 4 hours in London & Kent. Robust, secure, and low maintenance solutions tested to UK fire standards.",
+    description:
+      "Our steel fire doors are certified for up to 4 hours, providing a robust and low-maintenance solution designed to stop fire spread long enough for sprinkler systems to work and protect emergency fire crews entering the building. All our inspectors are fully qualified, and only ironmongery tested and approved with its doorset is used.",
+    highlights: [
+      "Certified fire resistance ratings for up to 4 hours (FD240)",
+      "Robust, low-maintenance, and tamper-resistant steel doorsets",
+      "Fully qualified fire safety inspectors & comprehensive surveys",
+      "Exclusively approved and tested ironmongery fitted with each doorset",
+    ],
+    ctaText: "Get a Steel Door Estimate",
+  },
+  {
+    id: "fire-door-manufacturing",
+    title: "Fire Door Manufacturing",
+    badge: "Bespoke Joinery",
+    tagline:
+      "Bespoke fire door manufacturing tailored to your exact decor and specification",
+    metaTitle: "Bespoke Fire Door Manufacturing London & Kent | Cosmic Fire",
+    metaDescription:
+      "Bespoke commercial fire doors rated from 30 mins to 4 hours in London & Kent. Acoustic ratings up to 54dB, hardwood, softwood, and flush styles.",
+    description:
+      "We manufacture fire doors to match any style of decor whilst maintaining complete certification to all fire regulations. We work both independently and in partnership with Interior Designers, Architects, builders, and contractors. Every doorset incorporates your specific design requirements while being fully regulated and certificated on all parts, including frames and glass.",
+    highlights: [
+      "Fire ratings from 30 minutes up to 4 hours (FD30 – FD240)",
+      "Acoustic fire doors rated up to 54dB sound reduction",
+      "Hardwood, softwood, moulded, and flush contemporary finishes",
+      "Fully regulated on all components including frames and glazed panels",
+    ],
+    ctaText: "Get an Inspection Estimate",
   },
 ];
 
@@ -215,6 +252,18 @@ export const SERVICE_IMAGES: Record<
     alt: "Technician performing routine fire door servicing, closer adjustments, and seal maintenance",
     category: "core",
     tag: "Regular Maintenance",
+  },
+  "door-upgrade": {
+    url: "/images/services/door-upgrade.webp",
+    alt: "Specialist upgrading existing commercial timber fire door with intumescent seals and certified hardware",
+    category: "core",
+    tag: "Fire Door Upgrade",
+  },
+  "dry-lining": {
+    url: "/images/services/dry-lining.webp",
+    alt: "Commercial fire-rated dry lining and plasterboard partition wall installation",
+    category: "passive",
+    tag: "Dry Lining",
   },
   "fire-stopping": {
     url: "/images/services/fire-stopping.webp",
