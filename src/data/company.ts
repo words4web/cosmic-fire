@@ -5,7 +5,7 @@ export const COMPANY_CONTACT: CompanyContact = {
   phone: "07432 576606",
   phoneRaw: "07432576606",
   email: "info@cosmicfire.co.uk",
-  operatingHours: "Monday – Friday: 8:00 AM – 5:00 PM",
+  operatingHours: "Monday – Saturday: 8:00 AM – 5:00 PM",
   operatingHoursEmergency:
     "24/7/365 Emergency Monitoring & Corrective Response",
   monitoringCenterStatus: "ACTIVE • ALL LOOPS NORMAL",
