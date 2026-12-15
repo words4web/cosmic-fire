@@ -136,7 +136,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
         </div>
 
         {/* Main Navbar */}
-        <div className="w-full h-16 sm:h-20 px-4 sm:px-6 md:px-8 lg:px-12 flex items-center justify-between">
+        <div className="w-full h-24 sm:h-28 px-4 sm:px-6 md:px-8 lg:px-12 flex items-center justify-between">
           <button
             onClick={() => handleNavClick("home")}
             className="flex items-center group text-left cursor-pointer h-full py-1.5"
@@ -144,7 +144,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
             <img
               src="/logo.png"
               alt="Cosmic Fire Solutions - Commercial Fire Protection Engineers"
-              className="h-full w-auto max-h-12 sm:max-h-14 object-contain transition-transform group-hover:scale-105"
+              className="h-full w-auto max-h-24 sm:max-h-28 object-contain transition-transform group-hover:scale-105"
             />
           </button>
 
@@ -174,7 +174,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                       <span>{item.label}</span>
                       <ChevronDown
                         className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                          servicesDropdownOpen ? "rotate-180 text-[#044FB7]" : ""
+                          servicesDropdownOpen
+                            ? "rotate-180 text-[#044FB7]"
+                            : ""
                         }`}
                       />
                     </button>
@@ -284,14 +286,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
               transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="absolute right-0 top-0 bottom-0 w-[85%] max-w-[340px] bg-[#FFFDF8] h-full shadow-2xl flex flex-col justify-between p-6 z-50 overflow-y-auto"
               onClick={(e) => e.stopPropagation()}>
-              
               {/* Drawer Header */}
               <div>
                 <div className="flex items-center justify-between pb-5 border-b border-[#E7DED0]">
                   <img
                     src="/logo.png"
                     alt="Cosmic Fire Solutions - Navigation Menu Logo"
-                    className="h-10 w-auto object-contain"
+                    className="h-20 w-auto object-contain"
                   />
                   <button
                     onClick={() => setMobileMenuOpen(false)}

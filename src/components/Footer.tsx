@@ -36,7 +36,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <img
                 src="/logo.png"
                 alt="Cosmic Fire Solutions - Commercial Fire Safety & Protection UK"
-                className="w-56 sm:w-64 md:w-80 h-auto max-h-36 object-contain object-center transition-transform group-hover:scale-105"
+                className="w-56 sm:w-64 md:w-72 h-auto max-h-44 object-contain object-center transition-transform group-hover:scale-105"
               />
             </button>
 
