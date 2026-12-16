@@ -19,7 +19,6 @@ export default function ServiceDetailPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
 
-  // Support legacy or aliased slugs
   const slugAliases: Record<string, string> = {
     "fire-safety-inspection": "fire-door-inspections",
     "fire-protection-installation": "fire-door-installation",
@@ -31,7 +30,6 @@ export default function ServiceDetailPage() {
   const service = DETAILED_SERVICES_DATA.find((s) => s.id === targetId);
   const imageMeta = service ? SERVICE_IMAGES[service.id] : null;
 
-  // Other services for explore/navigation at the bottom
   const otherServices = DETAILED_SERVICES_DATA.filter(
     (s) => s.id !== service?.id,
   ).slice(0, 3);
@@ -51,7 +49,8 @@ export default function ServiceDetailPage() {
           Service Not Found
         </h1>
         <p className="text-text-secondary text-xs sm:text-sm mb-6 max-w-md">
-          The requested fire protection service could not be located in our directory.
+          The requested fire protection service could not be located in our
+          directory.
         </p>
         <Link
           to="/"
@@ -85,19 +84,19 @@ export default function ServiceDetailPage() {
 
   return (
     <div className="bg-surface-bg text-text-primary min-h-[85vh] flex flex-col">
-      {/* Service Focus Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0C1524] via-[#102038] to-[#0A111E] text-white pt-8 sm:pt-14 pb-14 sm:pb-20 border-b border-white/10">
         <div className="absolute top-0 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-[#0489F8]/15 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 sm:left-1/4 w-60 sm:w-80 h-60 sm:h-80 bg-[#FC7A21]/15 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Breadcrumb Navigation */}
           <nav className="flex items-center gap-2 text-[11px] sm:text-xs font-mono-tech text-white/60 mb-6 sm:mb-8 overflow-x-auto whitespace-nowrap py-1">
             <Link to="/" className="hover:text-white transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link to="/#why-cosmic-fire" className="hover:text-white transition-colors">
+            <Link
+              to="/#why-cosmic-fire"
+              className="hover:text-white transition-colors">
               Services
             </Link>
             <span>/</span>
@@ -107,7 +106,6 @@ export default function ServiceDetailPage() {
           </nav>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Details */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -134,7 +132,6 @@ export default function ServiceDetailPage() {
                 {service.description}
               </p>
 
-              {/* Call to Actions (Compact & Proportionate) */}
               <div className="pt-1 sm:pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                 <button
                   type="button"
@@ -153,14 +150,13 @@ export default function ServiceDetailPage() {
               </div>
             </motion.div>
 
-            {/* Right Column: Hero Image Card */}
             {imageMeta && (
               <motion.div
                 initial={{ opacity: 0, scale: 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
                 className="lg:col-span-5 w-full">
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-white/20 shadow-2xl aspect-[4/3] sm:aspect-[16/11] bg-surface-muted group">
+                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-white/20 shadow-2xl aspect-[3/4] sm:aspect-[4/4] bg-surface-muted group">
                   <img
                     src={imageMeta.url}
                     alt={imageMeta.alt}
@@ -190,7 +186,8 @@ export default function ServiceDetailPage() {
               Other Certified Services
             </h3>
             <p className="text-xs sm:text-sm text-text-secondary mt-0.5">
-              Explore complementary passive fire protection and door compliance solutions
+              Explore complementary passive fire protection and door compliance
+              solutions
             </p>
           </div>
           <Link
@@ -211,7 +208,9 @@ export default function ServiceDetailPage() {
                 className="group flex flex-col bg-surface-card rounded-2xl border border-surface-border overflow-hidden hover:border-[#044FB7]/40 transition-all duration-300 shadow-xs hover:shadow-lg">
                 <div className="relative h-40 w-full overflow-hidden bg-surface-muted">
                   <img
-                    src={meta?.url || "/images/services/fire-door-inspections.webp"}
+                    src={
+                      meta?.url || "/images/services/fire-door-inspections.webp"
+                    }
                     alt={meta?.alt || item.title}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"

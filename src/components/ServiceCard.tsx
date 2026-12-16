@@ -9,8 +9,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
 }) => {
   return (
     <div className="flex flex-col bg-surface-card rounded-2xl sm:rounded-3xl border border-surface-border overflow-hidden hover:border-[#044FB7]/40 transition-all duration-300 shadow-xs hover:shadow-xl group">
-      {/* Photographic Header */}
-      <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-surface-muted">
+      <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-surface-muted">
         <img
           src={imageMeta.url}
           alt={imageMeta.alt}
@@ -37,7 +36,6 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
         </div>
       </div>
 
-      {/* Card Content Body */}
       <div className="p-5 sm:p-6 flex-grow flex flex-col justify-between">
         <div>
           <p className="text-xs sm:text-sm text-text-secondary leading-relaxed mb-4">
